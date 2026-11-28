@@ -235,6 +235,10 @@
 			transform: scale(0.95);
 			transition-duration: 50ms;
 		}
+		
+		.buttons::after {
+			content:attr(data-file);
+		}
 	</style>
 	<title>でぃすてぃにーボタン</title>
 </head>
@@ -352,405 +356,157 @@
 
 	<div class="button-main">
 		<div class="button-group">
-			<button type="button" class="buttons sounds" data-file="あ↑">
-				あ↑♡
-			</button>
-			<button type="button" class="buttons sounds" data-file="あ↑wアッハハッww">
-				あ↑wアッハハッww
-			</button>
-			<button type="button" class="buttons sounds" data-file="あぁぁぁぁぁぁぁぁ(ry">
-				あぁぁぁぁぁぁぁぁ(ry
-			</button>
-			<button type="button" class="buttons sounds" data-file="あぁっ！！ww">
-				あぁっ！！ww
-			</button>
-			<button type="button" class="buttons sounds" data-file="アーメ゛ン">
-				アーメ゛ン
-			</button>
-			<button type="button" class="buttons sounds" data-file="挨拶1">
-				挨拶1
-			</button>
-			<button type="button" class="buttons sounds" data-file="挨拶Miss">
-				挨拶Miss
-			</button>
-			<button type="button" class="buttons sounds" data-file="あおぎりリスナー大歓喜">
-				あおぎりリスナー大歓喜
-			</button>
-			<button type="button" class="buttons sounds" data-file="あかりさん">
-				あかりさん
-			</button>
-			<button type="button" class="buttons sounds" data-file="あだ名クラッシャーやばい">
-				あだ名クラッシャーやばい
-			</button>
-			<button type="button" class="buttons sounds" data-file="あの女">
-				あの女
-			</button>
-			<button type="button" class="buttons sounds" data-file="いいオカズになりました..か？">
-				いいオカズになりました..か？
-			</button>
-			<button type="button" class="buttons sounds" data-file="イチゴジャムフィーバー">
-				イチゴジャムフィーバー
-			</button>
-			<button type="button" class="buttons sounds" data-file="いちにいちにいちごさん..w">
-				いちにいちにいちごさん..w
-			</button>
-			<button type="button" class="buttons sounds" data-file="いちリスナーすぎた">
-				いちリスナーすぎた
-			</button>
-			<button type="button" class="buttons sounds" data-file="いったん練習ってことで">
-				いったん練習ってことで
-			</button>
-			<button type="button" class="buttons sounds" data-file="いぶちゃんw">
-				いぶちゃんw
-			</button>
-			<button type="button" class="buttons sounds" data-file="いやマジインターネット弁慶">
-				いやマジインターネット弁慶
-			</button>
-			<button type="button" class="buttons sounds" data-file="う゛ぅ゛ぅ゛ん">
-				う゛ぅ゛ぅ゛ん
-			</button>
-			<button type="button" class="buttons sounds" data-file="うるっせぇ黙れ1">
-				うるっせぇ黙れ1
-			</button>
-			<button type="button" class="buttons sounds" data-file="うるっせぇ黙れ2">
-				うるっせぇ黙れ2
-			</button>
-			<button type="button" class="buttons sounds" data-file="うわぁぁぁぁぁあ">
-				うわぁぁぁぁぁあ
-			</button>
-			<button type="button" class="buttons sounds" data-file="ASMR">
-				ASM"R"
-			</button>
-			<button type="button" class="buttons sounds" data-file="エゴサの鬼なんで">
-				エゴサの鬼なんで
-			</button>
-			<button type="button" class="buttons sounds" data-file="エゴサのお化けだから">
-				エゴサのお化けだから
-			</button>
-			<button type="button" class="buttons sounds" data-file="エッティ">
-				エッティ
-			</button>
-			<button type="button" class="buttons sounds" data-file="えへへ">
-				えへへ
-			</button>
-			<button type="button" class="buttons sounds" data-file="エロい">
-				エロい
-			</button>
-			<button type="button" class="buttons sounds" data-file="お゛ぉ゛ぉ゛ぉ゛ぉ゛ぉ゛ぉ゛(汚声注意)">
-				お゛ぉ゛ぉ゛ぉ゛ぉ゛ぉ゛ぉ゛(汚声注意)
-			</button>
-			<button type="button" class="buttons sounds" data-file="おぉ疲れさまでしたぁ～">
-				おぉ疲れさまでしたぁ～
-			</button>
-			<button type="button" class="buttons sounds" data-file="お゛ぉん">
-				お゛ぉん
-			</button>
-			<button type="button" class="buttons sounds" data-file="オタク君ざっこぉ">
-				オタク君ざっこぉ
-			</button>
-			<button type="button" class="buttons sounds" data-file="男より男ォ！？">
-				男より男ォ！？
-			</button>
-			<button type="button" class="buttons sounds" data-file="おはよぉ～">
-				おはよぉ～
-			</button>
-			<button type="button" class="buttons sounds" data-file="お胸に異常がありまくりです！">
-				お胸に異常がありまくりです！
-			</button>
-			<button type="button" class="buttons sounds" data-file="思ったより健全でしかなかった">
-				思ったより健全でしかなかった
-			</button>
-			<button type="button" class="buttons sounds" data-file="終わってんだろ">
-				終わってんだろ
-			</button>
-			<button type="button" class="buttons sounds" data-file="女だからぁ">
-				女だからぁ
-			</button>
+			<button type="button" class="buttons sounds" data-file="あ↑♡"></button>
+			<button type="button" class="buttons sounds" data-file="あ↑♡wアッハハッww"></button>
+			<button type="button" class="buttons sounds" data-file="あぁぁぁぁぁぁぁぁ(ry"></button>
+			<button type="button" class="buttons sounds" data-file="あぁっ！！ww"></button>
+			<button type="button" class="buttons sounds" data-file="アーメ゛ン"></button>
+			<button type="button" class="buttons sounds" data-file="挨拶1"></button>
+			<button type="button" class="buttons sounds" data-file="挨拶Miss"></button>
+			<button type="button" class="buttons sounds" data-file="あおぎりリスナー大歓喜"></button>
+			<button type="button" class="buttons sounds" data-file="あかりさん"></button>
+			<button type="button" class="buttons sounds" data-file="あだ名クラッシャーヤバい"></button>
+			<button type="button" class="buttons sounds" data-file="あの女"></button>
+			<button type="button" class="buttons sounds" data-file="いいオカズになりました..か？"></button>
+			<button type="button" class="buttons sounds" data-file="イチゴジャムフィーバー"></button>
+			<button type="button" class="buttons sounds" data-file="いちにいちにいちごさん..w"></button>
+			<button type="button" class="buttons sounds" data-file="いちリスナーすぎた"></button>
+			<button type="button" class="buttons sounds" data-file="いったん練習ってことで"></button>
+			<button type="button" class="buttons sounds" data-file="いぶちゃんw"></button>
+			<button type="button" class="buttons sounds" data-file="いやマジインターネット弁慶"></button>
+			<button type="button" class="buttons sounds" data-file="う゛ぅ゛ぅ゛ん"></button>
+			<button type="button" class="buttons sounds" data-file="うるっせぇ黙れ1"></button>
+			<button type="button" class="buttons sounds" data-file="うるっせぇ黙れ2"></button>
+			<button type="button" class="buttons sounds" data-file="うわぁぁぁぁぁあ"></button>
+			<button type="button" class="buttons sounds" data-file="ASMR"></button>
+			<button type="button" class="buttons sounds" data-file="エゴサの鬼なんで"></button>
+			<button type="button" class="buttons sounds" data-file="エゴサのお化けだから"></button>
+			<button type="button" class="buttons sounds" data-file="エッティ"></button>
+			<button type="button" class="buttons sounds" data-file="えへへ"></button>
+			<button type="button" class="buttons sounds" data-file="エロい"></button>
+			<button type="button" class="buttons sounds" data-file="お゛ぉ゛ぉ゛ぉ゛ぉ゛ぉ゛ぉ゛(汚声注意)"></button>
+			<button type="button" class="buttons sounds" data-file="おぉ疲れさまでしたぁ～"></button>
+			<button type="button" class="buttons sounds" data-file="お゛ぉん"></button>
+			<button type="button" class="buttons sounds" data-file="オタク君ざっこぉ"></button>
+			<button type="button" class="buttons sounds" data-file="男より男ォ！？"></button>
+			<button type="button" class="buttons sounds" data-file="おはよぉ～"></button>
+			<button type="button" class="buttons sounds" data-file="お胸に異常がありまくりです！"></button>
+			<button type="button" class="buttons sounds" data-file="思ったより健全でしかなかった"></button>
+			<button type="button" class="buttons sounds" data-file="終わってんだろ"></button>
+			<button type="button" class="buttons sounds" data-file="女だからぁ"></button>
 		</div>
 
 		<div class="button-group">
-			<button type="button" class="buttons sounds" data-file="金、男、愛！">
-				金、男、愛！
-			</button>
-			<button type="button" class="buttons sounds" data-file="仮置きどんぐりで">
-				仮置きどんぐりで
-			</button>
-			<button type="button" class="buttons sounds" data-file="感度良いから">
-				感度良いから
-			</button>
-			<button type="button" class="buttons sounds" data-file="かわいいっしょ">
-				かわいいっしょ
-			</button>
-			<button type="button" class="buttons sounds" data-file="ガン見はできなかったね">
-				ガン見はできなかったね
-			</button>
-			<button type="button" class="buttons sounds" data-file="危険人物">
-				危険人物
-			</button>
-			<button type="button" class="buttons sounds" data-file="気持ちいい">
-				気持ちいい
-			</button>
-			<button type="button" class="buttons sounds" data-file="気持ちぃ～w">
-				気持ちぃ～w
-			</button>
-			<button type="button" class="buttons sounds" data-file="緊張x3">
-				緊張x3
-			</button>
-			<button type="button" class="buttons sounds" data-file="クリアしちゃった">
-				クリアしちゃった
-			</button>
-			<button type="button" class="buttons sounds" data-file="こまるさん">
-				こまるさん
-			</button>
+			<button type="button" class="buttons sounds" data-file="金、男、愛！"></button>
+			<button type="button" class="buttons sounds" data-file="仮置きどんぐりで"></button>
+			<button type="button" class="buttons sounds" data-file="感度良いから"></button>
+			<button type="button" class="buttons sounds" data-file="かわいいっしょ"></button>
+			<button type="button" class="buttons sounds" data-file="ガン見はできなかったね"></button>
+			<button type="button" class="buttons sounds" data-file="危険人物"></button>
+			<button type="button" class="buttons sounds" data-file="気持ちいい"></button>
+			<button type="button" class="buttons sounds" data-file="気持ちぃ～w"></button>
+			<button type="button" class="buttons sounds" data-file="緊張x3"></button>
+			<button type="button" class="buttons sounds" data-file="クリアしちゃった"></button>
+			<button type="button" class="buttons sounds" data-file="こまるさん"></button>
 		</div>
 
 		<div class="button-group">
-			<button type="button" class="buttons sounds" data-file="サークルクラッシャー">
-				サークルクラッ"シャー"
-			</button>
-			<button type="button" class="buttons sounds" data-file="舌打ち1">
-				舌打ち1
-			</button>
-			<button type="button" class="buttons sounds" data-file="実写しか手札がねぇんだよ">
-				実写しか手札がねぇんだよ
-			</button>
-			<button type="button" class="buttons sounds" data-file="邪気">
-				邪気
-			</button>
-			<button type="button" class="buttons sounds" data-file="巡回します">
-				巡回します
-			</button>
-			<button type="button" class="buttons sounds" data-file="承認欲求の鎌足だから">
-				承認欲求の鎌足だから
-			</button>
-			<button type="button" class="buttons sounds" data-file="ジワッちゃった">
-				ジワッちゃった
-			</button>
-			<button type="button" class="buttons sounds" data-file="すごいエッチな声出してる">
-				すごいエッチな声出してる
-			</button>
-			<button type="button" class="buttons sounds" data-file="スパっチャ！">
-				スパっチャ！
-			</button>
-			<button type="button" class="buttons sounds" data-file="生活習慣終わってるからさ">
-				生活習慣終わってるからさ
-			</button>
-			<button type="button" class="buttons sounds" data-file="せっかく収益化したのに">
-				せっかく収益化したのに
-			</button>
-			<button type="button" class="buttons sounds" data-file="0はいくら掛けても0なのよ">
-				0はいくら掛けても0なのよ
-			</button>
+			<button type="button" class="buttons sounds" data-file="サークルクラッシャー"></button>
+			<button type="button" class="buttons sounds" data-file="舌打ち1"></button>
+			<button type="button" class="buttons sounds" data-file="実写しか手札がねぇんだよ"></button>
+			<button type="button" class="buttons sounds" data-file="邪気"></button>
+			<button type="button" class="buttons sounds" data-file="巡回します"></button>
+			<button type="button" class="buttons sounds" data-file="承認欲求の鎌足だから"></button>
+			<button type="button" class="buttons sounds" data-file="ジワッちゃった"></button>
+			<button type="button" class="buttons sounds" data-file="すごいエッチな声出してる"></button>
+			<button type="button" class="buttons sounds" data-file="スパっチャ！"></button>
+			<button type="button" class="buttons sounds" data-file="生活習慣終わってるからさ"></button>
+			<button type="button" class="buttons sounds" data-file="せっかく収益化したのに"></button>
+			<button type="button" class="buttons sounds" data-file="0はいくら掛けても0なのよ"></button>
 		</div>
 
 		<div class="button-group">
-			<button type="button" class="buttons sounds" data-file="だがしかしところがどっこい">
-				だがしかしところがどっこい
-			</button>
-			<button type="button" class="buttons sounds" data-file="確かにx3">
-				確かにx3
-			</button>
-			<button type="button" class="buttons sounds" data-file="ダハッw">
-				ダハッw
-			</button>
-			<button type="button" class="buttons sounds" data-file="たまちゃん">
-				たまちゃん
-			</button>
-			<button type="button" class="buttons sounds" data-file="ちゃんと胸があります">
-				ちゃんと胸があります
-			</button>
-			<button type="button" class="buttons sounds" data-file="チラッﾁﾗｯと">
-				チラッﾁﾗｯと
-			</button>
-			<button type="button" class="buttons sounds" data-file="できません">
-				できません
-			</button>
-			<button type="button" class="buttons sounds" data-file="どきどきしちゃう">
-				どきどきしちゃう
-			</button>
-			<button type="button" class="buttons sounds" data-file="ところがどっこい">
-				ところがどっこい
-			</button>
-			<button type="button" class="buttons sounds" data-file="ドピュッと">
-				ドピュッと
-			</button>
-			<button type="button" class="buttons sounds" data-file="鳥肌x4で～">
-				鳥肌x4で～
-			</button>
-			<button type="button" class="buttons sounds" data-file="ドロン！">
-				ドロン！
-			</button>
+			<button type="button" class="buttons sounds" data-file="だがしかしところがどっこい"></button>
+			<button type="button" class="buttons sounds" data-file="確かにx3"></button>
+			<button type="button" class="buttons sounds" data-file="ダハッw"></button>
+			<button type="button" class="buttons sounds" data-file="たまちゃん"></button>
+			<button type="button" class="buttons sounds" data-file="ちゃんと胸があります"></button>
+			<button type="button" class="buttons sounds" data-file="チラッﾁﾗｯと"></button>
+			<button type="button" class="buttons sounds" data-file="できません"></button>
+			<button type="button" class="buttons sounds" data-file="どきどきしちゃう"></button>
+			<button type="button" class="buttons sounds" data-file="ところがどっこい"></button>
+			<button type="button" class="buttons sounds" data-file="ドピュッと"></button>
+			<button type="button" class="buttons sounds" data-file="鳥肌x4で～"></button>
+			<button type="button" class="buttons sounds" data-file="ドロン！"></button>
 		</div>
 
 		<div class="button-group">
-			<button type="button" class="buttons sounds" data-file="なにもできません">
-				なにもできません
-			</button>
-			<button type="button" class="buttons sounds" data-file="なんもできないんだもん本当に">
-				なんもできないんだもん本当に
-			</button>
-			<button type="button" class="buttons sounds" data-file="乳腺">
-				乳腺
-			</button>
-			<button type="button" class="buttons sounds" data-file="妊娠の予定とかはないんで～">
-				妊娠の予定とかはないんで～
-			</button>
-			<button type="button" class="buttons sounds" data-file="寝てないからさ">
-				寝てないからさ
-			</button>
-			<button type="button" class="buttons sounds" data-file="寝てません">
-				寝てません
-			</button>
-			<button type="button" class="buttons sounds" data-file="脳汁ドバドバ">
-				脳汁ドバドバ
-			</button>
+			<button type="button" class="buttons sounds" data-file="なにもできません"></button>
+			<button type="button" class="buttons sounds" data-file="なんもできないんだもん本当に"></button>
+			<button type="button" class="buttons sounds" data-file="乳腺"></button>
+			<button type="button" class="buttons sounds" data-file="妊娠の予定とかはないんで～"></button>
+			<button type="button" class="buttons sounds" data-file="寝てないからさ"></button>
+			<button type="button" class="buttons sounds" data-file="寝てませんw"></button>
+			<button type="button" class="buttons sounds" data-file="脳汁ドバドバ"></button>
 		</div>
 
 		<div class="button-group">
-			<button type="button" class="buttons sounds" data-file="吐きそう">
-				吐きそう
-			</button>
-			<button type="button" class="buttons sounds" data-file="ハゲ女からいらっしゃーいみんなー">
-				ハゲ女からいらっしゃーいみんなー
-			</button>
-			<button type="button" class="buttons sounds" data-file="800人の前でドwラミングを披露したw">
-				800人の前でドwラミングを披露したw
-			</button>
-			<button type="button" class="buttons sounds" data-file="話聞いてる？">
-				話聞いてる？
-			</button>
-			<button type="button" class="buttons sounds" data-file="はにゃ？">
-				はにゃ？
-			</button>
-			<button type="button" class="buttons sounds" data-file="パパの手ねグローブみたいなのw">
-				パパの手ねグローブみたいなのw
-			</button>
-			<button type="button" class="buttons sounds" data-file="比較的貧乳気味の集まり">
-				比較的貧乳気味の集まり
-			</button>
-			<button type="button" class="buttons sounds" data-file="ファミレスはちょっと">
-				ファミレスはちょっと
-			</button>
-			<button type="button" class="buttons sounds" data-file="ふざけんなてめぇ">
-				ふざけんなてめぇ
-			</button>
-			<button type="button" class="buttons sounds" data-file="藤井せんせーが置いてった爆弾">
-				藤井せんせーが置いてった爆弾
-			</button>
-			<button type="button" class="buttons sounds" data-file="ぶち殺されたいの？">
-				ぶち殺されたいの？
-			</button>
-			<button type="button" class="buttons sounds" data-file="ブラッペップラァ(ブラックペッパー)">
-				ブラッペップラァ(ブラックペッパー)
-			</button>
-			<button type="button" class="buttons sounds" data-file="ブランディングやばーい">
-				ブランディングやばーい
-			</button>
-			<button type="button" class="buttons sounds" data-file="本当に神様って意地悪すぎる">
-				本当に神様って意地悪すぎる
-			</button>
-			<button type="button" class="buttons sounds" data-file="ほんとに悔しい">
-				ほんとに悔しい
-			</button>
+			<button type="button" class="buttons sounds" data-file="吐きそう"></button>
+			<button type="button" class="buttons sounds" data-file="ハゲ女からいらっしゃーいみんなー"></button>
+			<button type="button" class="buttons sounds" data-file="800人の前でドwラミングを披露したw"></button>
+			<button type="button" class="buttons sounds" data-file="話聞いてる？"></button>
+			<button type="button" class="buttons sounds" data-file="はにゃ？"></button>
+			<button type="button" class="buttons sounds" data-file="パパの手ねグローブみたいなのw"></button>
+			<button type="button" class="buttons sounds" data-file="比較的貧乳気味の集まり"></button>
+			<button type="button" class="buttons sounds" data-file="ファミレスはちょっと"></button>
+			<button type="button" class="buttons sounds" data-file="ふざけんなてめぇ"></button>
+			<button type="button" class="buttons sounds" data-file="藤井せんせーが置いてった爆弾"></button>
+			<button type="button" class="buttons sounds" data-file="ぶち殺されたいの？"></button>
+			<button type="button" class="buttons sounds" data-file="ブラッペップラァ(ブラックペッパー)"></button>
+			<button type="button" class="buttons sounds" data-file="ブランディングやばーい">utton>
+			<button type="button" class="buttons sounds" data-file="本当に神様って意地悪すぎる"></button>
+			<button type="button" class="buttons sounds" data-file="ほんとに悔しい"></button>
 		</div>
 
 		<div class="button-group">
-			<button type="button" class="buttons sounds" data-file="ま、弄り合うとか？">
-				ま、弄り合うとか？
-			</button>
-			<button type="button" class="buttons sounds" data-file="まじまじと見れないじゃん人の胸">
-				まじまじと見れないじゃん人の胸
-			</button>
-			<button type="button" class="buttons sounds" data-file="間違えた！x3">
-				間違えた！x3
-			</button>
-			<button type="button" class="buttons sounds" data-file="回り回ってループというか">
-				回り回ってループというか
-			</button>
-			<button type="button" class="buttons sounds" data-file="ムクムクゥ～～">
-				ムクムクゥ～～
-			</button>
-			<button type="button" class="buttons sounds" data-file="胸はもちろん…ありません">
-				胸はもちろん…ありません
-			</button>
-			<button type="button" class="buttons sounds" data-file="メイナが所属するグループ…">
-				メイナが所属するグループ全部破壊してきた
-			</button>
-			<button type="button" class="buttons sounds" data-file="メイナさん？">
-				メイナさん？
-			</button>
-			<button type="button" class="buttons sounds" data-file="メイナの代打がメイナだったからね">
-				メイナの代打がメイナだったからね
-			</button>
-			<button type="button" class="buttons sounds" data-file="メイナも好き～">
-				メイナも好き～
-			</button>
-			<button type="button" class="buttons sounds" data-file="メイにゃん陰キャか～">
-				メイにゃん陰キャか～
-			</button>
-			<button type="button" class="buttons sounds" data-file="めーちゃんね">
-				めーちゃんね
-			</button>
-			<button type="button" class="buttons sounds" data-file="めっちゃデカかったほんとに">
-				めっちゃデカかったほんとに
-			</button>
+			<button type="button" class="buttons sounds" data-file="ま、弄り合うとか？"></button>
+			<button type="button" class="buttons sounds" data-file="まじまじと見れないじゃん人の胸"></button>
+			<button type="button" class="buttons sounds" data-file="間違えた！x3"></button>
+			<button type="button" class="buttons sounds" data-file="回り回ってループというか"></button>
+			<button type="button" class="buttons sounds" data-file="ムクムクゥ～～"></button>
+			<button type="button" class="buttons sounds" data-file="胸はもちろん…ありません"></button>
+			<button type="button" class="buttons sounds" data-file="メイナが所属するグループ…"></button>
+			<button type="button" class="buttons sounds" data-file="メイナさん？"></button>
+			<button type="button" class="buttons sounds" data-file="メイナの代打がメイナだったからね"></button>
+			<button type="button" class="buttons sounds" data-file="メイナも好き～"></button>
+			<button type="button" class="buttons sounds" data-file="メイにゃん陰キャか～"></button>
+			<button type="button" class="buttons sounds" data-file="めーちゃんね"></button>
+			<button type="button" class="buttons sounds" data-file="めっちゃデカかったほんとに"></button>
 		</div>
 
 		<div class="button-group">
-			<button type="button" class="buttons sounds" data-file="やかましい">
-				やかましい
-			</button>
-			<button type="button" class="buttons sounds" data-file="やったね！">
-				やったね！
-			</button>
-			<button type="button" class="buttons sounds" data-file="やってんなこれ">
-				やってんなこれ
-			</button>
-			<button type="button" class="buttons sounds" data-file="やられたら倍返しするだけだから">
-				やられたら倍返しするだけだから
-			</button>
-			<button type="button" class="buttons sounds" data-file="やる気スイッチ故障中">
-				やる気スイッチ故障中
-			</button>
-			<button type="button" class="buttons sounds" data-file="要注意人物">
-				要注意人物
-			</button>
-			<button type="button" class="buttons sounds" data-file="よしよし">
-				よしよし
-			</button>
-			<button type="button" class="buttons sounds" data-file="よしよし">
-				43kgです
-			</button>
-			<button type="button" class="buttons sounds" data-file="よしよし">
-				45~46kg目指してる
-			</button>
+			<button type="button" class="buttons sounds" data-file="やかましい"></button>
+			<button type="button" class="buttons sounds" data-file="やったね！"></button>
+			<button type="button" class="buttons sounds" data-file="やってんなこれ"></button>
+			<button type="button" class="buttons sounds" data-file="やられたら倍返しするだけだから"></button>
+			<button type="button" class="buttons sounds" data-file="やる気スイッチ故障中"></button>
+			<button type="button" class="buttons sounds" data-file="要注意人物"></button>
+			<button type="button" class="buttons sounds" data-file="よしよし"></button>
+			<button type="button" class="buttons sounds" data-file="43kgです"></button>
+			<button type="button" class="buttons sounds" data-file="45~46kg目指してる"></button>
 		</div>
 
 		<div class="button-group">
-			<button type="button" class="buttons sounds" data-file="LINEみた～？">
-				LINEみた～？
-			</button>
-			<button type="button" class="buttons sounds" data-file="レントゲン写真横からです">
-				レントゲン写真横からです
-			</button>
+			<button type="button" class="buttons sounds" data-file="LINEみた～？"></button>
+			<button type="button" class="buttons sounds" data-file="レントゲン写真横からです"></button>
 		</div>
 
 		<div class="button-group">
-			<button type="button" class="buttons sounds" data-file="わかるでしょ">
-				わかるでしょ
-			</button>
-			<button type="button" class="buttons sounds" data-file="わかんない..w">
-				わかんない..w
-			</button>
-			<button type="button" class="buttons sounds" data-file="笑い">
-				笑い
-			</button>
-			<button type="button" class="buttons sounds" data-file="んっんっんっんっんっんっ">
-				んっんっんっんっんっんっ
-			</button>
-			<button type="button" class="buttons sounds" data-file="んーーーー">
-				んーーーー
-			</button>
+			<button type="button" class="buttons sounds" data-file="わかるでしょ"></button>
+			<button type="button" class="buttons sounds" data-file="わかんない..w"></button>
+			<button type="button" class="buttons sounds" data-file="笑い"></button>
+			<button type="button" class="buttons sounds" data-file="んっんっんっんっんっんっ">button>
+			<button type="button" class="buttons sounds" data-file="んーーーー"></button>
 		</div>
 	</div>
 
