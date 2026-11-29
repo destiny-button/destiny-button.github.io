@@ -235,10 +235,12 @@
 			transform: scale(0.95);
 			transition-duration: 50ms;
 		}
-		
-		.buttons::after {
-			content:attr(data-file);
+
+		/* data-fileをボタン内容に反映 */
+		.sounds::after {
+			content: attr(data-file);
 		}
+
 	</style>
 	<title>でぃすてぃにーボタン</title>
 </head>
@@ -263,44 +265,44 @@
 	</div>
 
 	<nav class="menu">
-		<ul style="padding: 0px; align-content: center;">
-			<div style="display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center;">
-				<div class="info">
-					<h2 style="color: White; text-align: center;">このサイトについて</h2>
-					<p style="color: White; padding: 5px; text-align: center;">
-						<span
-							style="font-size: 14px; color: White; border: solid #484848 2px; border-radius: 4px; background-color: #252525; padding: 4px; order: 2;">
-							現在のボタン数は
-							<span id="buttons-number" style="color: var(--help1); font-size: 16px;"></span>です。
-						</span>
-						<br><br>
-						ゆうぎり高校所属のVTuber、運命メイナ様の配信でのボイスを載せるサイトです。
-						<br>
-						宇志海ボタンさん、剣持ボタン+さんなどを参考にしています。感謝。
-						<br><br>
-						メイナ様、そろそろめーちゃんとのコラボしてください！
-						<br>
-						10月くらいからずっと待ってるよ！
-						<br><br>
-						本サイトは「ゆうぎり高校」および「あおぎり高校」の
-						<br>
-						二次創作ガイドライン（以下ガイドライン）に則って公開しています。
-						<br>
-						本サイトは上記のガイドラインの第一条で定義された「改変物」を公開するもので、
-						<br>
-						非公式・非営利目的で活動するコンテンツです。
-						<br>
-						切り抜き方が不適切・誤解を生む表現だと指摘された場合のボイスの削除や、
-						<br>
-						本サイトへの公開差し止めなどの要請には、なるべく迅速に対応いたします。
-						<br><br>
-						制作：
-						<a href="https://x.com/donguri_qiq" target="_blank" style="order: 1;">
-							いお
-						</a>
-					</p>
-				</div>
-				<!--
+		<br><br>
+		<div style="display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center;">
+			<div class="info">
+				<h2 style="color: White; text-align: center;">このサイトについて</h2>
+				<p style="color: White; padding: 5px; text-align: center;">
+					<span
+						style="font-size: 14px; color: White; border: solid #484848 2px; border-radius: 4px; background-color: #252525; padding: 4px; order: 2;">
+						現在のボタン数は
+						<span id="buttons-number" style="color: var(--help1); font-size: 16px;"></span>です。
+					</span>
+					<br><br>
+					ゆうぎり高校所属のVTuber、運命メイナ様の配信でのボイスを載せるサイトです。
+					<br>
+					宇志海ボタンさん、剣持ボタン+さんなどを参考にしています。感謝。
+					<br><br>
+					メイナ様、そろそろめーちゃんとのコラボしてください！
+					<br>
+					10月くらいからずっと待ってるよ！
+					<br><br>
+					本サイトは「ゆうぎり高校」および「あおぎり高校」の
+					<br>
+					二次創作ガイドライン（以下ガイドライン）に則って公開しています。
+					<br>
+					本サイトは上記のガイドラインの第一条で定義された「改変物」を公開するもので、
+					<br>
+					非公式・非営利目的で活動するコンテンツです。
+					<br>
+					切り抜き方が不適切・誤解を生む表現だと指摘された場合のボイスの削除や、
+					<br>
+					本サイトへの公開差し止めなどの要請には、なるべく迅速に対応いたします。
+					<br><br>
+					制作：
+					<a href="https://x.com/donguri_qiq" target="_blank" style="order: 1;">
+						いお
+					</a>
+				</p>
+			</div>
+			<!--
 				<div class="line-anker">
 					<div>
 						<li><a href="#a-line" onclick="$('.menu').toggleClass('open'); $('.hamburger').toggleClass('active');">あ行へ飛ぶ</a></li>
@@ -318,46 +320,44 @@
 					</div>
 				</div>
 				-->
+		</div>
+		<div class="profile">
+			<img style="order: 1;" src="./image/meina gif.gif" width="290px" height="290px" />
+			<div style="order: 2;">
+				<p style="text-align: center;"></p>
+				<p style="color: White; font-size: 25px; margin: 2px;"><ruby>運命メイナ<rt class="name">𝑑𝑒𝑠𝑡𝑖𝑛𝑦
+							𝑚𝑒𝑖𝑛𝑎</rt></ruby></p>
+				<p style="color: White; text-align: start; min-width: 300px;">
+					承認欲求に貪欲なバケモノ。<br>普段から大口を叩きがちだが、<br>ただのインターネット弁慶である。<br>活動を通して自分の生きた証を残すとともに、<br>運命…まさにデスティニーを探している。<br>富豪になることを夢に、<br>己の無限なる付加価値を見つけるため、<br>ゆうぎり高校に爆誕！
+				</p>
 			</div>
-			<div class="profile">
-				<img style="order: 1;" src="./image/meina gif.gif" width="290px" height="290px" />
-				<div style="order: 2;">
-					<p style="text-align: center;"></p>
-					<p style="color: White; font-size: 25px; margin: 2px;"><ruby>運命メイナ<rt class="name">𝑑𝑒𝑠𝑡𝑖𝑛𝑦
-								𝑚𝑒𝑖𝑛𝑎</rt></ruby></p>
-					<p style="color: White; text-align: start; min-width: 300px;">
-						承認欲求に貪欲なバケモノ。<br>普段から大口を叩きがちだが、<br>ただのインターネット弁慶である。<br>活動を通して自分の生きた証を残すとともに、<br>運命…まさにデスティニーを探している。<br>富豪になることを夢に、<br>己の無限なる付加価値を見つけるため、<br>ゆうぎり高校に爆誕！
-					</p>
-				</div>
-				<div class="connection-links">
-					<a href="https://vhs-city.com/yugirihighschool/members/destiny-meina/ " target="_blank"
-						style="order: 1;"><img src="./image/ゆうぎり_ロゴ.png" />公式プロフィール</a>
-					<a href="https://www.youtube.com/@DestinyMeina" target="_blank" style="order: 2;"><img
-							src="./image/YouTube.png" />YouTubeチャンネル</a>
-					<a href="https://x.com/DestinyMeina" target="_blank" style="order: 3;"><img
-							src="./image/X.png" />Xアカウント</a>
-					<a href="https://ci-en.net/creator/39817" target="_blank" style="order: 4;"><img
-							src="./image/Ci-en.png" />Ci-enプロフィール</a>
-					<a href="https://marshmallow-qa.com/7tvpjqbz48ph90z" target="_blank" style="order: 5;"><img
-							src="./image/マシュマロ.png" />マシュマロ</a>
-					<a href="https://wikiwiki.jp/yugiri-hs/%E9%81%8B%E5%91%BD%E3%83%A1%E3%82%A4%E3%83%8A"
-						target="_blank" style="order: 7;"><img src="./image/WikiWiki.png" />非公式Wiki</a>
-					<a href="https://playboard.co/en/channel/UCbsgSnDh12vTloogn0g6lPQ" target="_blank"
-						style="order: 6;"><img src="./image/PlayBoard.png" />PLAYBOARD</a>
-					<a href="https://subscribercounter.com/channel/UCbsgSnDh12vTloogn0g6lPQ" target="_blank"
-						style="order: 7;"><img src="./image/subscribercounter.png" />subscribercounter</a>
-				</div>
+			<div class="connection-links">
+				<a href="https://vhs-city.com/yugirihighschool/members/destiny-meina/ " target="_blank"
+					style="order: 1;"><img src="./image/ゆうぎり_ロゴ.png" />公式プロフィール</a>
+				<a href="https://www.youtube.com/@DestinyMeina" target="_blank" style="order: 2;"><img
+						src="./image/YouTube.png" />YouTubeチャンネル</a>
+				<a href="https://x.com/DestinyMeina" target="_blank" style="order: 3;"><img
+						src="./image/X.png" />Xアカウント</a>
+				<a href="https://ci-en.net/creator/39817" target="_blank" style="order: 4;"><img
+						src="./image/Ci-en.png" />Ci-enプロフィール</a>
+				<a href="https://marshmallow-qa.com/7tvpjqbz48ph90z" target="_blank" style="order: 5;"><img
+						src="./image/マシュマロ.png" />マシュマロ</a>
+				<a href="https://wikiwiki.jp/yugiri-hs/%E9%81%8B%E5%91%BD%E3%83%A1%E3%82%A4%E3%83%8A" target="_blank"
+					style="order: 7;"><img src="./image/WikiWiki.png" />非公式Wiki</a>
+				<a href="https://playboard.co/en/channel/UCbsgSnDh12vTloogn0g6lPQ" target="_blank"
+					style="order: 6;"><img src="./image/PlayBoard.png" />PLAYBOARD</a>
+				<a href="https://subscribercounter.com/channel/UCbsgSnDh12vTloogn0g6lPQ" target="_blank"
+					style="order: 7;"><img src="./image/subscribercounter.png" />subscribercounter</a>
 			</div>
-			</div>
-		</ul>
+		</div>
 	</nav>
 
 	<br>
 
 	<div class="button-main">
 		<div class="button-group">
-			<button type="button" class="buttons sounds" data-file="あ↑♡"></button>
-			<button type="button" class="buttons sounds" data-file="あ↑♡wアッハハッww"></button>
+			<button type="button" class="buttons sounds2" data-file="あ↑">あ↑♡</button>
+			<button type="button" class="buttons sounds2" data-file="あ↑wアッハハッww">あ↑♡wアッハハッww</button>
 			<button type="button" class="buttons sounds" data-file="あぁぁぁぁぁぁぁぁ(ry"></button>
 			<button type="button" class="buttons sounds" data-file="あぁっ！！ww"></button>
 			<button type="button" class="buttons sounds" data-file="アーメ゛ン"></button>
@@ -505,7 +505,7 @@
 			<button type="button" class="buttons sounds" data-file="わかるでしょ"></button>
 			<button type="button" class="buttons sounds" data-file="わかんない..w"></button>
 			<button type="button" class="buttons sounds" data-file="笑い"></button>
-			<button type="button" class="buttons sounds" data-file="んっんっんっんっんっんっ"><button>
+			<button type="button" class="buttons sounds" data-file="んっんっんっんっんっんっ"></button>
 			<button type="button" class="buttons sounds" data-file="んーーーー"></button>
 		</div>
 	</div>
@@ -520,7 +520,7 @@
 		<!--ここからJavaScript-->
 		<script type="module">
 			// ボタン数カウント
-			var ButtonsNumber = document.querySelectorAll('.sounds').length;
+			var ButtonsNumber = document.querySelectorAll('.sounds, .sounds2').length;
 			// idにカウントした数値を適用
 			document.getElementById('buttons-number').textContent = ButtonsNumber;
 
