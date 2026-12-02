@@ -10,7 +10,7 @@
 	<meta charset="UTF-8">
 	<meta name="robots" content="noindex,nofollow">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="shortcut icon" href="./image/favicon.ico">
+	<link rel="shortcut icon" href="./images/favicon.ico">
 	<style type="text/css">
 		/* 変数の定義 */
 		:root {
@@ -44,8 +44,8 @@
 
 		/* 背景のスタイル */
 		body {
-			background-image: url('./image/background_image.jpg');
-			background-color: rgba(0, 0, 0, 0.5);
+			background-image: url('./images/background_image.jpg');
+			background-color: rgba(20, 10, 13, 0.6);
 			background-blend-mode: multiply;
 			font-family: ヒラギノ角ゴ ProN W3, HiraKakuProN-W3, Yu Gothic, 游ゴシック, メイリオ, Meiryo, monospace;
 		}
@@ -120,7 +120,7 @@
 
 		/* 回転するスタイル */
 		.hamburger.active {
-			transform: rotate(90deg);
+			transform: rotate(180deg);
 		}
 
 		/* メニューが開いたとき */
@@ -193,7 +193,7 @@
 			border-radius: 7px;
 			padding: 6px;
 			padding-left: 12px;
-			text-align: start;
+			text-align: center;
 			display: flex;
 			flex-direction: row;
 			flex-wrap: wrap;
@@ -204,6 +204,7 @@
 		/* 行ごとのボタングループのスタイル */
 		.button-group {
 			margin-top: 50px;
+			text-align: match-parent;
 		}
 
 		/* ボタンのスタイル */
@@ -237,10 +238,13 @@
 		}
 
 		/* data-fileをボタン内容に反映 */
-		.sounds::after {
+		.sounds::before {
 			content: attr(data-file);
 		}
 
+		.sounds2::before {
+			content: attr(data-display);
+		}
 	</style>
 	<title>でぃすてぃにーボタン</title>
 </head>
@@ -322,7 +326,7 @@
 				-->
 		</div>
 		<div class="profile">
-			<img style="order: 1;" src="./image/meina gif.gif" width="290px" height="290px" />
+			<img style="order: 1;" src="./images/meina-profile.gif" width="290px" height="290px" />
 			<div style="order: 2;">
 				<p style="text-align: center;"></p>
 				<p style="color: White; font-size: 25px; margin: 2px;"><ruby>運命メイナ<rt class="name">𝑑𝑒𝑠𝑡𝑖𝑛𝑦
@@ -333,21 +337,21 @@
 			</div>
 			<div class="connection-links">
 				<a href="https://vhs-city.com/yugirihighschool/members/destiny-meina/ " target="_blank"
-					style="order: 1;"><img src="./image/ゆうぎり_ロゴ.png" />公式プロフィール</a>
+					style="order: 1;"><img src="./images/ゆうぎり_ロゴ.png" />公式プロフィール</a>
 				<a href="https://www.youtube.com/@DestinyMeina" target="_blank" style="order: 2;"><img
-						src="./image/YouTube.png" />YouTubeチャンネル</a>
+						src="./images/YouTube.png" />YouTubeチャンネル</a>
 				<a href="https://x.com/DestinyMeina" target="_blank" style="order: 3;"><img
-						src="./image/X.png" />Xアカウント</a>
+						src="./images/X.png" />Xアカウント</a>
 				<a href="https://ci-en.net/creator/39817" target="_blank" style="order: 4;"><img
-						src="./image/Ci-en.png" />Ci-enプロフィール</a>
+						src="./images/Ci-en.png" />Ci-enプロフィール</a>
 				<a href="https://marshmallow-qa.com/7tvpjqbz48ph90z" target="_blank" style="order: 5;"><img
-						src="./image/マシュマロ.png" />マシュマロ</a>
+						src="./images/マシュマロ.png" />マシュマロ</a>
 				<a href="https://wikiwiki.jp/yugiri-hs/%E9%81%8B%E5%91%BD%E3%83%A1%E3%82%A4%E3%83%8A" target="_blank"
-					style="order: 7;"><img src="./image/WikiWiki.png" />非公式Wiki</a>
+					style="order: 7;"><img src="./images/WikiWiki.png" />非公式Wiki</a>
 				<a href="https://playboard.co/en/channel/UCbsgSnDh12vTloogn0g6lPQ" target="_blank"
-					style="order: 6;"><img src="./image/PlayBoard.png" />PLAYBOARD</a>
-				<a href="https://subscribercounter.com/channel/UCbsgSnDh12vTloogn0g6lPQ" target="_blank"
-					style="order: 7;"><img src="./image/subscribercounter.png" />subscribercounter</a>
+					style="order: 6;"><img src="./images/PlayBoard.png" />PLAYBOARD</a>
+				<a href="https://subscribercounter.com/fullscreen/UCbsgSnDh12vTloogn0g6lPQ" target="_blank"
+					style="order: 7;"><img src="./images/subscribercounter.png" />subscribercounter</a>
 			</div>
 		</div>
 	</nav>
@@ -356,15 +360,16 @@
 
 	<div class="button-main">
 		<div class="button-group">
-			<button type="button" class="buttons sounds2" data-file="あ↑">あ↑♡</button>
-			<button type="button" class="buttons sounds2" data-file="あ↑wアッハハッww">あ↑♡wアッハハッww</button>
+			<button type="button" class="buttons sounds2" data-file="あ↑" data-display="あ↑♡"></button>
+			<button type="button" class="buttons sounds2" data-file="あ↑wアッハハッww" data-display="あ↑♡wアッハハッww"></button>
 			<button type="button" class="buttons sounds" data-file="あぁぁぁぁぁぁぁぁ(ry"></button>
 			<button type="button" class="buttons sounds" data-file="あぁっ！！ww"></button>
 			<button type="button" class="buttons sounds" data-file="アーメ゛ン"></button>
-			<button type="button" class="buttons sounds" data-file="挨拶1"></button>
-			<button type="button" class="buttons sounds" data-file="挨拶Miss"></button>
+			<button type="button" class="buttons sounds" data-file="あーん"></button>
 			<button type="button" class="buttons sounds" data-file="あおぎりリスナー大歓喜"></button>
 			<button type="button" class="buttons sounds" data-file="あかりさん"></button>
+			<button type="button" class="buttons sounds" data-file="開かな～い"></button>
+			<button type="button" class="buttons sounds" data-file="握力ね～確か12kgとかだった気がする"></button>
 			<button type="button" class="buttons sounds" data-file="あだ名クラッシャーヤバい"></button>
 			<button type="button" class="buttons sounds" data-file="あの女"></button>
 			<button type="button" class="buttons sounds" data-file="いいオカズになりました..か？"></button>
@@ -377,12 +382,15 @@
 			<button type="button" class="buttons sounds" data-file="う゛ぅ゛ぅ゛ん"></button>
 			<button type="button" class="buttons sounds" data-file="うるっせぇ黙れ1"></button>
 			<button type="button" class="buttons sounds" data-file="うるっせぇ黙れ2"></button>
+			<button type="button" class="buttons sounds" data-file="うるっせぇ黙れ3"></button>
+			<button type="button" class="buttons sounds" data-file="うるっせぇ黙れ4"></button>
 			<button type="button" class="buttons sounds" data-file="うわぁぁぁぁぁあ"></button>
-			<button type="button" class="buttons sounds" data-file="ASMR"></button>
+			<button type="button" class="buttons sounds2" data-file="ASMR" data-display="ASM&quot;R&quot;"></button>
 			<button type="button" class="buttons sounds" data-file="エゴサの鬼なんで"></button>
 			<button type="button" class="buttons sounds" data-file="エゴサのお化けだから"></button>
 			<button type="button" class="buttons sounds" data-file="エッティ"></button>
 			<button type="button" class="buttons sounds" data-file="えへへ"></button>
+			<button type="button" class="buttons sounds" data-file="えらいねぇ～"></button>
 			<button type="button" class="buttons sounds" data-file="エロい"></button>
 			<button type="button" class="buttons sounds" data-file="お゛ぉ゛ぉ゛ぉ゛ぉ゛ぉ゛ぉ゛(汚声注意)"></button>
 			<button type="button" class="buttons sounds" data-file="おぉ疲れさまでしたぁ～"></button>
@@ -397,12 +405,15 @@
 		</div>
 
 		<div class="button-group">
+			<button type="button" class="buttons sounds" data-file="確定演出だ"></button>
 			<button type="button" class="buttons sounds" data-file="金、男、愛！"></button>
 			<button type="button" class="buttons sounds" data-file="仮置きどんぐりで"></button>
-			<button type="button" class="buttons sounds" data-file="感度良いから"></button>
+			<button type="button" class="buttons sounds2" data-file="かわいい">かわいい♡</button>
 			<button type="button" class="buttons sounds" data-file="かわいいっしょ"></button>
+			<button type="button" class="buttons sounds" data-file="感度良いから"></button>
 			<button type="button" class="buttons sounds" data-file="ガン見はできなかったね"></button>
 			<button type="button" class="buttons sounds" data-file="危険人物"></button>
+			<button type="button" class="buttons sounds" data-file="君覚えたからね？"></button>
 			<button type="button" class="buttons sounds" data-file="気持ちいい"></button>
 			<button type="button" class="buttons sounds" data-file="気持ちぃ～w"></button>
 			<button type="button" class="buttons sounds" data-file="緊張x3"></button>
@@ -415,10 +426,13 @@
 			<button type="button" class="buttons sounds" data-file="舌打ち1"></button>
 			<button type="button" class="buttons sounds" data-file="実写しか手札がねぇんだよ"></button>
 			<button type="button" class="buttons sounds" data-file="邪気"></button>
+			<button type="button" class="buttons sounds" data-file="しゅごいぃ～"></button>
 			<button type="button" class="buttons sounds" data-file="巡回します"></button>
 			<button type="button" class="buttons sounds" data-file="承認欲求の鎌足だから"></button>
 			<button type="button" class="buttons sounds" data-file="ジワッちゃった"></button>
+			<button type="button" class="buttons sounds" data-file="新人だから、甘やかしてくれてただけってこと？"></button>
 			<button type="button" class="buttons sounds" data-file="すごいエッチな声出してる"></button>
+			<button type="button" class="buttons sounds" data-file="すごーい！"></button>
 			<button type="button" class="buttons sounds" data-file="スパっチャ！"></button>
 			<button type="button" class="buttons sounds" data-file="生活習慣終わってるからさ"></button>
 			<button type="button" class="buttons sounds" data-file="せっかく収益化したのに"></button>
@@ -430,9 +444,11 @@
 			<button type="button" class="buttons sounds" data-file="確かにx3"></button>
 			<button type="button" class="buttons sounds" data-file="ダハッw"></button>
 			<button type="button" class="buttons sounds" data-file="たまちゃん"></button>
+			<button type="button" class="buttons sounds" data-file="駄目だよ？そんなコメントしたら"></button>
 			<button type="button" class="buttons sounds" data-file="ちゃんと胸があります"></button>
 			<button type="button" class="buttons sounds" data-file="チラッﾁﾗｯと"></button>
 			<button type="button" class="buttons sounds" data-file="できません"></button>
+			<button type="button" class="buttons sounds" data-file="どうすんだよ"></button>
 			<button type="button" class="buttons sounds" data-file="どきどきしちゃう"></button>
 			<button type="button" class="buttons sounds" data-file="ところがどっこい"></button>
 			<button type="button" class="buttons sounds" data-file="ドピュッと"></button>
@@ -508,6 +524,15 @@
 			<button type="button" class="buttons sounds" data-file="んっんっんっんっんっんっ"></button>
 			<button type="button" class="buttons sounds" data-file="んーーーー"></button>
 		</div>
+
+		<div class="button-group">
+			<button type="button" class="buttons sounds2" data-file="挨拶20260619" data-display="2026/06/19 初配信"></button>
+			<button type="button" class="buttons sounds2" data-file="挨拶20260621" data-display="2026/06/21"></button>
+			<button type="button" class="buttons sounds2" data-file="挨拶20260622Miss"
+				data-display="2026/06/21 Miss"></button>
+			<button type="button" class="buttons sounds2" data-file="挨拶20260622" data-display="2026/06/22"></button>
+			<button type="button" class="buttons sounds2" data-file="挨拶20261114" data-display="2026/11/14"></button>
+		</div>
 	</div>
 
 	<!--
@@ -516,7 +541,7 @@
 	</button>
 	-->
 
-	<footer>
+	<div>
 		<!--ここからJavaScript-->
 		<script type="module">
 			// ボタン数カウント
@@ -566,6 +591,10 @@
 							// エレメントのIDを指定
 							audio.id = file;
 							audio.src = setDir + file + '.mp3';
+							audio.volume = 0.8;
+
+							// いつか使うかもしれない音量調整機能
+							// audio.volume = this.getAttribute('audio-volume');
 
 							// [audio]を生成する
 							document.body.appendChild(audio);
@@ -608,7 +637,7 @@
 			})();
 		</script>
 		<script src="jquery-3.6.0.min.js"></script>
-	</footer>
+	</div>
 
 </body>
 
